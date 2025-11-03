@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Trabalho Prático 06 - Semanas 11 e 12
 
 Nessa etapa, você irá evoluir o projeto anterior e montando um ambiente de desenvolvimento mais completo, típico de projetos profissionais. Nesse processo, vamos utilizar um **servidor backend simulado** com o JSON Server que fornece uma APIs RESTful a partir de um arquivo JSON.
@@ -73,3 +74,22 @@ Ao criar suas estruturas de dados no arquivo db.json, você poderá obter estes 
 * na pasta **`db`**, com o arquivo `db.json`.
 
 Deixe todos os demais arquivos e pastas desse repositório inalterados. **PRESTE MUITA ATENÇÃO NISSO.**
+=======
+Nome: Joao Victor Penido    
+Matricula: 899630
+Proposta de projeto escolhida: sistema web para gerenciar informações sobre jogos
+Breve descrição sobre seu projeto: Aplicação web para gerenciamento de jogos com CRUD completo, consumindo dados de uma API RESTful simulada via JSON Server.
+Print dos testes da API com Postman ou similar
+
+![alt text](get.png)
+
+![alt text](post.png)
+
+![alt text](PUT.png)
+
+![alt text](DELETE.png)
+
+Print da aba NETWORK com requisições Fetch/XHR POST e GET
+
+![alt text](pirnt.png)
+>>>>>>> e6d88e4 (resolvidos conflitos)

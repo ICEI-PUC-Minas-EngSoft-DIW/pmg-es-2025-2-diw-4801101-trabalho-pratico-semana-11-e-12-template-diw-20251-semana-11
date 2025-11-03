@@ -1,0 +1,150 @@
+{
+  "jogos": [
+    {
+      "id": "2",
+      "nome": "Super Mario Odyssey",
+      "genero": "Plataforma / Aventura",
+      "desenvolvedora": "Nintendo",
+      "data_lancamento": "2017-10-27",
+      "descricao": "Mario viaja pelo mundo capturando Bowser e salvando Peach.",
+      "destaque": true,
+      "imagem_principal": "https://via.placeholder.com/400x200?text=Mario",
+      "personagens": [
+        {
+          "id": 1,
+          "nome": "Mario",
+          "descricao": "Encandor aventureiro",
+          "imagem": "https://via.placeholder.com/200x200?text=Mario"
+        },
+        {
+          "id": 2,
+          "nome": "Cappy",
+          "descricao": "Chapéu mágico parceiro do Mario",
+          "imagem": "https://via.placeholder.com/200x200?text=Cappy"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "nome": "Minecraft",
+      "genero": "Sandbox / Sobrevivência",
+      "desenvolvedora": "Mojang",
+      "data_lancamento": "2011-11-18",
+      "descricao": "Jogo de construção e exploração em mundos gerados aleatoriamente.",
+      "destaque": true,
+      "imagem_principal": "https://via.placeholder.com/400x200?text=Minecraft",
+      "personagens": [
+        {
+          "id": 1,
+          "nome": "Steve",
+          "descricao": "Personagem padrão masculino",
+          "imagem": "https://via.placeholder.com/200x200?text=Steve"
+        },
+        {
+          "id": 2,
+          "nome": "Alex",
+          "descricao": "Personagem padrão feminino",
+          "imagem": "https://via.placeholder.com/200x200?text=Alex"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "nome": "Among Us",
+      "genero": "Multiplayer / Estratégia",
+      "desenvolvedora": "Innersloth",
+      "data_lancamento": "2018-06-15",
+      "descricao": "Jogo de dedução social em que tripulantes identificam impostores.",
+      "destaque": false,
+      "imagem_principal": "https://via.placeholder.com/400x200?text=Among+Us",
+      "personagens": [
+        {
+          "id": 1,
+          "nome": "Crewmate",
+          "descricao": "Tripulante que completa tarefas",
+          "imagem": "https://via.placeholder.com/200x200?text=Crewmate"
+        },
+        {
+          "id": 2,
+          "nome": "Impostor",
+          "descricao": "Personagem que sabota e elimina tripulantes",
+          "imagem": "https://via.placeholder.com/200x200?text=Impostor"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "nome": "Fortnite",
+      "genero": "Battle Royale / Ação",
+      "desenvolvedora": "Epic Games",
+      "data_lancamento": "2017-07-21",
+      "descricao": "Jogo de sobrevivência com construção e batalhas online.",
+      "destaque": false,
+      "imagem_principal": "https://via.placeholder.com/400x200?text=Fortnite",
+      "personagens": [
+        {
+          "id": 1,
+          "nome": "Jonesy",
+          "descricao": "Personagem padrão masculino",
+          "imagem": "https://via.placeholder.com/200x200?text=Jonesy"
+        },
+        {
+          "id": 2,
+          "nome": "Ramirez",
+          "descricao": "Personagem padrão feminino",
+          "imagem": "https://via.placeholder.com/200x200?text=Ramirez"
+        }
+      ]
+    },
+    {
+      "id": "aba3"
+    },
+    {
+      "id": "f44d"
+    },
+    {
+      "id": "37e3",
+      "nome": "ASSA",
+      "genero": "SAAS",
+      "desenvolvedora": "AA",
+      "data_lancamento": "2000-02-09",
+      "descricao": "DD",
+      "imagem_principal": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU_8OtFSKhATVcCWF1Pd83WLZ4Rt_IzoexfA&s",
+      "destaque": false,
+      "personagens": []
+    },
+    {
+      "id": "e0de",
+      "nome": "ASSA",
+      "genero": "SAAS",
+      "desenvolvedora": "A",
+      "data_lancamento": "2000-02-09",
+      "descricao": "SS",
+      "imagem_principal": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU_8OtFSKhATVcCWF1Pd83WLZ4Rt_IzoexfA&s",
+      "destaque": false,
+      "personagens": []
+    },
+    {
+      "id": "f6ab",
+      "nome": "JOAO VICTOR PENIDO",
+      "genero": "DD",
+      "desenvolvedora": "DD",
+      "data_lancamento": "2000-02-09",
+      "descricao": "DD",
+      "imagem_principal": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU_8OtFSKhATVcCWF1Pd83WLZ4Rt_IzoexfA&s",
+      "destaque": false,
+      "personagens": []
+    },
+    {
+      "id": "ed25",
+      "nome": "JOAO VICTOR PENIDO",
+      "genero": "A",
+      "desenvolvedora": "A",
+      "data_lancamento": "2000-02-09",
+      "descricao": "SS",
+      "imagem_principal": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU_8OtFSKhATVcCWF1Pd83WLZ4Rt_IzoexfA&s",
+      "destaque": false,
+      "personagens": []
+    }
+  ]
+}

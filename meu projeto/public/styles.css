@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+header {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+header h1 {
+    font-size: 1.8rem;
+}
+header nav a {
+    text-decoration: none;
+    font-weight: bold;
+}
+section {
+    padding: 20px 0;
+}
+section h2 {
+    margin-bottom: 20px;
+}
+.carousel-caption {
+    background-color: rgba(0,0,0,0.5);
+    padding: 10px;
+    border-radius: 5px;
+}
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+#info-geral img {
+    max-height: 400px;
+    width: 100%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+#fotos-container img {
+    height: 200px;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.4rem;
+    }
+    .card img {
+        height: 150px;
+    }
+    #info-geral img {
+        max-height: 250px;
+    }
+}
